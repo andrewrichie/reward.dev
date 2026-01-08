@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>reward.dev - Connected</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <div class="min-h-screen flex flex-col bg-zinc-800 text-white relative overflow-hidden">
+    <!-- Header with Navigation -->
+    <header class="flex items-center justify-between px-6 md:px-12 py-6 relative z-10">
+      <h1 class="text-xl font-bold">reward.dev</h1>
+      
+      <div class="flex items-center gap-3">
+        <button class="bg-zinc-700 hover:bg-zinc-600 text-white font-semibold py-2 px-4 rounded text-sm transition-colors">
+          krypt...Ba29r
+        </button>
+        <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold w-10 h-10 rounded transition-colors">
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="flex-1 flex items-center justify-center px-4 py-12 relative z-10">
+      <div class="max-w-4xl w-full text-center space-y-6">
+        <!-- Main Heading -->
+        <h2 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-tight px-4">
+          Your reward doesn't<br class="hidden sm:block">
+          have to wait till Heaven
+        </h2>
+        
+        <!-- Subheading -->
+        <p class="text-gray-400 text-base sm:text-lg md:text-xl px-4">
+          Get rewarded for building on solana blockchain 😊
+        </p>
+        
+        <!-- Single CTA Button -->
+        <div class="pt-4">
+          <a href="/dashboard.html">
+            <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-3 sm:py-4 px-8 sm:px-12 rounded transition-colors text-sm sm:text-base">
+              Get your reward now
+            </button>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Gift Box Illustration -->
+    <div class="absolute bottom-0 left-0 right-0 h-64 sm:h-80 md:h-96">
+      <!-- Spotlight effect -->
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-96 sm:w-[500px] md:w-[600px] h-48 sm:h-64 bg-gradient-to-t from-yellow-900/30 via-yellow-700/20 to-transparent rounded-t-full blur-2xl"></div>
+      
+      <!-- Gift Box -->
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-64 sm:w-80 md:w-96">
+        <!-- Box Base -->
+        <div class="relative">
+          <!-- Open box flaps -->
+          <div class="absolute bottom-32 left-1/2 -translate-x-1/2 w-48 h-32">
+            <!-- Left flap -->
+            <div class="absolute left-0 w-24 h-32 bg-gradient-to-br from-orange-500 to-red-600 origin-bottom-right transform -rotate-45 rounded-tl-lg"></div>
+            <!-- Right flap -->
+            <div class="absolute right-0 w-24 h-32 bg-gradient-to-bl from-orange-500 to-red-600 origin-bottom-left transform rotate-45 rounded-tr-lg"></div>
+          </div>
+          
+          <!-- Main box body -->
+          <div class="w-48 h-32 mx-auto bg-gradient-to-b from-red-500 to-red-700 rounded-lg relative overflow-hidden">
+            <!-- Ribbon vertical -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-full bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-400"></div>
+          </div>
+          
+          <!-- Lid floating above -->
+          <div class="absolute -top-8 left-1/2 -translate-x-1/2 w-56 h-16">
+            <div class="w-full h-full bg-gradient-to-b from-red-400 to-red-600 rounded-lg relative">
+              <!-- Bow -->
+              <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-24 h-16">
+                <!-- Bow loops -->
+                <div class="absolute left-0 w-12 h-12 bg-gradient-to-br from-yellow-300 to-yellow-500 rounded-full transform -rotate-12"></div>
+                <div class="absolute right-0 w-12 h-12 bg-gradient-to-bl from-yellow-300 to-yellow-500 rounded-full transform rotate-12"></div>
+                <!-- Bow center -->
+                <div class="absolute top-4 left-1/2 -translate-x-1/2 w-6 h-6 bg-gradient-to-b from-yellow-400 to-yellow-600 rounded-full"></div>
+              </div>
+              <!-- Ribbon horizontal -->
+              <div class="absolute top-1/2 -translate-y-1/2 left-0 right-0 h-4 bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-400"></div>
+            </div>
+          </div>
+          
+          <!-- Ribbon tails -->
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-32 h-24 flex justify-between">
+             <img src="src/img/gift-box.png">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
